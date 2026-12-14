@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="AlpineQuest 2.4.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+
+<trk>
+<name>Ski_Kerschkern</name>
+<trkseg>
+
+<trkpt lat="47.39721" lon="14.57687">
+<ele>1246</ele>
+<time>2019-04-06T06:13:46Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.39833" lon="14.57653">
+<ele>1248</ele>
+<time>2019-04-06T06:14:26Z</time>
+<hdop>14.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.39830" lon="14.57767">
+<ele>1262</ele>
+<time>2019-04-06T06:18:26Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+
+<trkpt lat="47.39850" lon="14.57901">
+<ele>1288</ele>
+<time>2019-04-06T06:21:46Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.39801" lon="14.58020">
+<ele>1294</ele>
+<time>2019-04-06T06:22:26Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+
+<trkpt lat="47.39682" lon="14.58178">
+<ele>1291</ele>
+<time>2019-04-06T06:26:01Z</time>
+<hdop>18.0</hdop>
+</trkpt>
+
+<trkpt lat="47.39667" lon="14.58248">
+<ele>1299</ele>
+<time>2019-04-06T06:28:40Z</time>
+<hdop>9.0</hdop>
+</trkpt>
+
+
+
+<trkpt lat="47.39616" lon="14.58367">
+<ele>1339</ele>
+<time>2019-04-06T06:32:40Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.39559" lon="14.58479">
+<ele>1347</ele>
+<time>2019-04-06T06:36:41Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.39427" lon="14.58598">
+<ele>1348</ele>
+<time>2019-04-06T06:44:01Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.39402" lon="14.58608">
+<ele>1353</ele>
+<time>2019-04-06T06:44:41Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.39354" lon="14.58629">
+<ele>1380</ele>
+<time>2019-04-06T06:46:00Z</time>
+<hdop>20.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.39195" lon="14.58674">
+<ele>1347</ele>
+<time>2019-04-06T06:50:41Z</time>
+<hdop>26.0</hdop>
+</trkpt>
+<trkpt lat="47.39186" lon="14.58691">
+<ele>1398</ele>
+<time>2019-04-06T06:51:47Z</time>
+<hdop>19.0</hdop>
+</trkpt>
+<trkpt lat="47.39123" lon="14.58775">
+<ele>1413</ele>
+<time>2019-04-06T06:53:06Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+<trkpt lat="47.39094" lon="14.58807">
+<ele>1420</ele>
+<time>2019-04-06T06:53:47Z</time>
+<hdop>28.0</hdop>
+</trkpt>
+<trkpt lat="47.39072" lon="14.58844">
+<ele>1430</ele>
+<time>2019-04-06T06:55:07Z</time>
+<hdop>23.0</hdop>
+</trkpt>
+
+<trkpt lat="47.39029" lon="14.58888">
+<ele>1460</ele>
+<time>2019-04-06T06:57:08Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.39003" lon="14.58946">
+<ele>1471</ele>
+<time>2019-04-06T06:58:27Z</time>
+<hdop>20.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38942" lon="14.59083">
+<ele>1478</ele>
+<time>2019-04-06T07:01:46Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.38940" lon="14.59162">
+<ele>1501</ele>
+<time>2019-04-06T07:03:46Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.38910" lon="14.59241">
+<ele>1505</ele>
+<time>2019-04-06T07:07:07Z</time>
+<hdop>21.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38873" lon="14.59364">
+<ele>1527</ele>
+<time>2019-04-06T07:09:06Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38817" lon="14.59464">
+<ele>1509</ele>
+<time>2019-04-06T07:11:46Z</time>
+<hdop>11.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38791" lon="14.59496">
+<ele>1540</ele>
+<time>2019-04-06T07:16:28Z</time>
+<hdop>23.0</hdop>
+</trkpt>
+<trkpt lat="47.38752" lon="14.59610">
+<ele>1554</ele>
+<time>2019-04-06T07:17:10Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+
+
+<trkpt lat="47.38718" lon="14.59710">
+<ele>1576</ele>
+<time>2019-04-06T07:25:21Z</time>
+<hdop>19.0</hdop>
+</trkpt>
+<trkpt lat="47.38688" lon="14.59754">
+<ele>1619</ele>
+<time>2019-04-06T07:26:41Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38648" lon="14.59826">
+<ele>1642</ele>
+<time>2019-04-06T07:28:42Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+<trkpt lat="47.38581" lon="14.59925">
+<ele>1645</ele>
+<time>2019-04-06T07:30:42Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+<trkpt lat="47.38482" lon="14.60089">
+<ele>1657</ele>
+<time>2019-04-06T07:38:02Z</time>
+<hdop>26.0</hdop>
+</trkpt>
+<trkpt lat="47.38466" lon="14.60099">
+<ele>1659</ele>
+<time>2019-04-06T07:39:22Z</time>
+<hdop>22.0</hdop>
+</trkpt>
+<trkpt lat="47.38446" lon="14.60111">
+<ele>1700</ele>
+<time>2019-04-06T07:40:02Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38361" lon="14.60196">
+<ele>1701</ele>
+<time>2019-04-06T07:43:32Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+<trkpt lat="47.38325" lon="14.60256">
+<ele>1702</ele>
+<time>2019-04-06T07:44:52Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38321" lon="14.60270">
+<ele>1709</ele>
+<time>2019-04-06T07:46:12Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38266" lon="14.60309">
+<ele>1716</ele>
+<time>2019-04-06T07:48:53Z</time>
+<hdop>12.0</hdop>
+</trkpt>
+<trkpt lat="47.38255" lon="14.60310">
+<ele>1742</ele>
+<time>2019-04-06T07:52:56Z</time>
+<hdop>5.0</hdop>
+</trkpt>
+<trkpt lat="47.38168" lon="14.60368">
+<ele>1762</ele>
+<time>2019-04-06T08:01:45Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38101" lon="14.60452">
+<ele>1777</ele>
+<time>2019-04-06T08:03:45Z</time>
+<hdop>12.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38067" lon="14.60509">
+<ele>1796</ele>
+<time>2019-04-06T08:08:25Z</time>
+<hdop>19.0</hdop>
+</trkpt>
+<trkpt lat="47.38076" lon="14.60520">
+<ele>1801</ele>
+<time>2019-04-06T08:09:44Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.38041" lon="14.60612">
+<ele>1822</ele>
+<time>2019-04-06T08:11:08Z</time>
+<hdop>34.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38072" lon="14.60721">
+<ele>1822</ele>
+<time>2019-04-06T08:15:05Z</time>
+<hdop>19.0</hdop>
+</trkpt>
+<trkpt lat="47.38064" lon="14.60739">
+<ele>1833</ele>
+<time>2019-04-06T08:15:45Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38089" lon="14.60844">
+<ele>1845</ele>
+<time>2019-04-06T08:19:45Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38142" lon="14.60918">
+<ele>1875</ele>
+<time>2019-04-06T08:23:05Z</time>
+<hdop>12.0</hdop>
+</trkpt>
+<trkpt lat="47.38123" lon="14.60977">
+<ele>1892</ele>
+<time>2019-04-06T08:24:23Z</time>
+<hdop>12.0</hdop>
+</trkpt>
+<trkpt lat="47.38111" lon="14.61008">
+<ele>1896</ele>
+<time>2019-04-06T08:25:05Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38101" lon="14.61048">
+<ele>1899</ele>
+<time>2019-04-06T08:25:45Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38097" lon="14.61080">
+<ele>1899</ele>
+<time>2019-04-06T08:26:26Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38094" lon="14.61111">
+<ele>1903</ele>
+<time>2019-04-06T08:27:06Z</time>
+<hdop>4.0</hdop>
+</trkpt>
+<trkpt lat="47.38091" lon="14.61143">
+<ele>1911</ele>
+<time>2019-04-06T08:27:47Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38085" lon="14.61162">
+<ele>1912</ele>
+<time>2019-04-06T08:28:28Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38083" lon="14.61191">
+<ele>1918</ele>
+<time>2019-04-06T08:29:08Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38083" lon="14.61215">
+<ele>1923</ele>
+<time>2019-04-06T08:29:49Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38083" lon="14.61234">
+<ele>1927</ele>
+<time>2019-04-06T08:30:29Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38100" lon="14.61270">
+<ele>1904</ele>
+<time>2019-04-06T08:31:42Z</time>
+<hdop>11.0</hdop>
+</trkpt>
+<trkpt lat="47.38102" lon="14.61284">
+<ele>1938</ele>
+<time>2019-04-06T08:37:40Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38128" lon="14.61312">
+<ele>1941</ele>
+<time>2019-04-06T08:38:29Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+<trkpt lat="47.38132" lon="14.61369">
+<ele>1956</ele>
+<time>2019-04-06T08:39:09Z</time>
+<hdop>9.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38182" lon="14.61401">
+<ele>1958</ele>
+<time>2019-04-06T08:41:10Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38201" lon="14.61409">
+<ele>1966</ele>
+<time>2019-04-06T08:42:55Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38270" lon="14.61483">
+<ele>1969</ele>
+<time>2019-04-06T08:45:35Z</time>
+<hdop>18.0</hdop>
+</trkpt>
+<trkpt lat="47.38281" lon="14.61517">
+<ele>1995</ele>
+<time>2019-04-06T08:46:16Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38286" lon="14.61560">
+<ele>2013</ele>
+<time>2019-04-06T08:47:39Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.38342" lon="14.61590">
+<ele>2046</ele>
+<time>2019-04-06T08:57:12Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38375" lon="14.61573">
+<ele>2073</ele>
+<time>2019-04-06T09:02:07Z</time>
+<hdop>9.0</hdop>
+</trkpt>
+<trkpt lat="47.38399" lon="14.61467">
+<ele>2089</ele>
+<time>2019-04-06T09:10:46Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38437" lon="14.61365">
+<ele>2098</ele>
+<time>2019-04-06T09:22:45Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+<trkpt lat="47.38470" lon="14.61366">
+<ele>2115</ele>
+<time>2019-04-06T09:24:06Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38470" lon="14.61392">
+<ele>2113</ele>
+<time>2019-04-06T09:25:26Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38524" lon="14.61375">
+<ele>2135</ele>
+<time>2019-04-06T09:28:07Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+<trkpt lat="47.38567" lon="14.61380">
+<ele>2155</ele>
+<time>2019-04-06T09:29:25Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38586" lon="14.61370">
+<ele>2164</ele>
+<time>2019-04-06T09:30:05Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+<trkpt lat="47.38606" lon="14.61390">
+<ele>2161</ele>
+<time>2019-04-06T09:32:45Z</time>
+<hdop>9.0</hdop>
+</trkpt>
+<trkpt lat="47.38638" lon="14.61366">
+<ele>2172</ele>
+<time>2019-04-06T09:33:26Z</time>
+<hdop>5.0</hdop>
+</trkpt>
+<trkpt lat="47.38656" lon="14.61353">
+<ele>2173</ele>
+<time>2019-04-06T09:36:07Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+<trkpt lat="47.38706" lon="14.61357">
+<ele>2217</ele>
+<time>2019-04-06T09:38:47Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+<trkpt lat="47.38776" lon="14.61377">
+<ele>2224</ele>
+<time>2019-04-06T09:43:27Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+<trkpt lat="47.38783" lon="14.61366">
+<ele>2237</ele>
+<time>2019-04-06T09:53:27Z</time>
+<hdop>5.0</hdop>
+</trkpt>
+<trkpt lat="47.38798" lon="14.61466">
+<ele>2185</ele>
+<time>2019-04-06T09:57:27Z</time>
+<hdop>3.0</hdop>
+</trkpt>
+<trkpt lat="47.38829" lon="14.61501">
+<ele>2197</ele>
+<time>2019-04-06T09:58:47Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38819" lon="14.61600">
+<ele>2191</ele>
+<time>2019-04-06T10:02:48Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38822" lon="14.61519">
+<ele>2195</ele>
+<time>2019-04-06T10:06:18Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38801" lon="14.61458">
+<ele>2194</ele>
+<time>2019-04-06T10:11:38Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+<trkpt lat="47.38789" lon="14.61438">
+<ele>2215</ele>
+<time>2019-04-06T10:12:58Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+<trkpt lat="47.38767" lon="14.61373">
+<ele>2209</ele>
+<time>2019-04-06T10:14:58Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.38776" lon="14.61371">
+<ele>2216</ele>
+<time>2019-04-06T10:16:33Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38728" lon="14.61343">
+<ele>2224</ele>
+<time>2019-04-06T10:19:54Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+<trkpt lat="47.38660" lon="14.61351">
+<ele>2162</ele>
+<time>2019-04-06T10:21:12Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+
+<trkpt lat="47.38567" lon="14.61313">
+<ele>2144</ele>
+<time>2019-04-06T10:23:12Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38540" lon="14.61216">
+<ele>2079</ele>
+<time>2019-04-06T10:23:53Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+<trkpt lat="47.38497" lon="14.61146">
+<ele>2034</ele>
+<time>2019-04-06T10:25:12Z</time>
+<hdop>14.0</hdop>
+</trkpt>
+<trkpt lat="47.38456" lon="14.61066">
+<ele>2004</ele>
+<time>2019-04-06T10:25:53Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38451" lon="14.60818">
+<ele>1912</ele>
+<time>2019-04-06T10:27:53Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38441" lon="14.60802">
+<ele>1866</ele>
+<time>2019-04-06T10:29:16Z</time>
+<hdop>40.0</hdop>
+</trkpt>
+<trkpt lat="47.38472" lon="14.60592">
+<ele>1805</ele>
+<time>2019-04-06T10:30:33Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.38471" lon="14.60538">
+<ele>1752</ele>
+<time>2019-04-06T10:31:53Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.38524" lon="14.60455">
+<ele>1759</ele>
+<time>2019-04-06T10:32:36Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.38549" lon="14.60360">
+<ele>1708</ele>
+<time>2019-04-06T10:35:14Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.38520" lon="14.60036">
+<ele>1613</ele>
+<time>2019-04-06T10:36:38Z</time>
+<hdop>31.0</hdop>
+</trkpt>
+<trkpt lat="47.38648" lon="14.59802">
+<ele>1580</ele>
+<time>2019-04-06T10:38:35Z</time>
+<hdop>7.0</hdop>
+</trkpt>
+<trkpt lat="47.38780" lon="14.59589">
+<ele>1538</ele>
+<time>2019-04-06T10:39:16Z</time>
+<hdop>6.0</hdop>
+</trkpt>
+<trkpt lat="47.38855" lon="14.59385">
+<ele>1508</ele>
+<time>2019-04-06T10:40:35Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.38926" lon="14.59173">
+<ele>1462</ele>
+<time>2019-04-06T10:41:16Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.39108" lon="14.58823">
+<ele>1438</ele>
+<time>2019-04-06T10:43:17Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.39191" lon="14.58685">
+<ele>1405</ele>
+<time>2019-04-06T10:43:57Z</time>
+<hdop>8.0</hdop>
+</trkpt>
+<trkpt lat="47.39315" lon="14.58623">
+<ele>1390</ele>
+<time>2019-04-06T10:46:36Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.39338" lon="14.58645">
+<ele>1386</ele>
+<time>2019-04-06T11:01:16Z</time>
+<hdop>11.0</hdop>
+</trkpt>
+<trkpt lat="47.39505" lon="14.58547">
+<ele>1378</ele>
+<time>2019-04-06T11:01:56Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.39541" lon="14.58545">
+<ele>1391</ele>
+<time>2019-04-06T11:02:36Z</time>
+<hdop>16.0</hdop>
+</trkpt>
+<trkpt lat="47.39600" lon="14.58492">
+<ele>1297</ele>
+<time>2019-04-06T11:03:16Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.39688" lon="14.58140">
+<ele>1291</ele>
+<time>2019-04-06T11:04:36Z</time>
+<hdop>10.0</hdop>
+</trkpt>
+<trkpt lat="47.39825" lon="14.57948">
+<ele>1286</ele>
+<time>2019-04-06T11:05:55Z</time>
+<hdop>15.0</hdop>
+</trkpt>
+<trkpt lat="47.39836" lon="14.57744">
+<ele>1248</ele>
+<time>2019-04-06T11:06:37Z</time>
+<hdop>32.0</hdop>
+</trkpt>
+<trkpt lat="47.39822" lon="14.57640">
+<ele>1275</ele>
+<time>2019-04-06T11:07:17Z</time>
+<hdop>27.0</hdop>
+</trkpt>
+<trkpt lat="47.39718" lon="14.57675">
+<ele>1231</ele>
+<time>2019-04-06T11:07:57Z</time>
+<hdop>13.0</hdop>
+</trkpt>
+<trkpt lat="47.39755" lon="14.57560">
+<ele>1227</ele>
+<time>2019-04-06T11:09:17Z</time>
+<hdop>11.0</hdop>
+</trkpt>
+
+<trkpt lat="47.39848" lon="14.57408">
+<ele>1186</ele>
+<time>2019-04-06T11:11:16Z</time>
+<hdop>17.0</hdop>
+</trkpt>
+<trkpt lat="47.39903" lon="14.57182">
+<ele>1177</ele>
+<time>2019-04-06T11:11:56Z</time>
+<hdop>14.0</hdop>
+</trkpt>
+</trkseg>
+</trk>
+</gpx>
